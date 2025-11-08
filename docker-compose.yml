@@ -51,7 +51,7 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
     volumes:
-      - ./data/kafka:/var/lib/kafka/data
+      - kafka-data:/var/lib/kafka/data
       - ./logs/kafka:/var/log/kafka/logs
     ports:
       - "9092:9092"
@@ -87,3 +87,7 @@ services:
 networks:
   local_dev:
     driver: bridge
+
+volumes:
+  kafka-data:
+    driver: local

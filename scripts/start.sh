@@ -44,7 +44,7 @@ $DOCKER_COMPOSE exec kafka /usr/bin/kafka-topics --create --if-not-exists \
 
 echo "Environment is ready!"
 echo "Services:"
-echo "- RabbitMQ Management: http://localhost:15672 (guest/guest)"
+echo "- RabbitMQ Management: http://localhost:15672 (admin/admin123)"
 echo "- Kafdrop: http://localhost:9000"
 echo "- Kafka External: localhost:9092"
 echo "- Kafka Internal: kafka:29092"
