@@ -1,0 +1,69 @@
+# 环境变量文件
+.env
+.env.local
+.env.production
+
+# 日志文件
+logs/
+*.log
+
+# 数据文件
+data/
+mysql-data/
+mongodb-data/
+redis-data/
+elasticsearch-data/
+kafka-data/
+rabbitmq-data/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PHP缓存
+/vendor/
+composer.lock
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Docker
+.dockerignore
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# 监控数据
+prometheus-data/
+grafana-data/
+alertmanager-data/
+loki-data/
