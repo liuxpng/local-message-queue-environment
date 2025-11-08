@@ -9,12 +9,6 @@ logs/
 
 # 数据文件
 data/
-mysql-data/
-mongodb-data/
-redis-data/
-elasticsearch-data/
-kafka-data/
-rabbitmq-data/
 
 # Python缓存
 __pycache__/
